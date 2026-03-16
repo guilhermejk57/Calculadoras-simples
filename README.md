@@ -33,8 +33,3 @@ Este repositório foi criado com o objetivo de praticar conceitos básicos de pr
 - Estruturas condicionais
 - Organização de código
 - Conversões e cálculos
-
-## Como executar
-1. Clone este repositório:
-```bash
-git clone https://github.com/seu-usuario/nome-do-repositorio.git
